@@ -1,2 +1,10 @@
-node_modules/
-dist/
+@"
+node_modules
+dist
+*.js.map
+*.d.ts.map
+src/*.js
+src/*.d.ts
+react-latihan/vite.config.js
+react-latihan/vite.config.d.ts
+"@ | Set-Content .gitignore
