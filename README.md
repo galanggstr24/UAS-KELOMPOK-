@@ -1,5 +1,3 @@
-=== PENGUMPULAN PROGRESS 1 — UAS PEMROGRAMAN DASAR ===
-
 Kelas / Kelompok   : T1F / Kelompok-06
 
 Judul / Tema       : Kasir Toko Baju (Aplikasi Console TypeScript)
@@ -10,8 +8,13 @@ Daftar Anggota & Akun GitHub:
 2. ⁠Wina Listiani - 263140707111035 (@winalistianii19-cmyk)
 3. Suci Nurul Fatimah - 263140707111038 (@sucynf)
 
-Ringkasan Capaian Progress 1:
-- Repository Public aktif dengan struktur awal (.gitignore, tsconfig.json, package.json, src/index.ts) dan program "Hello console" dapat dijalankan semua anggota.
-- README.md awal berisi daftar anggota, akun GitHub, dan tabel pembagian tugas.
-- Proposal & analisis awal (Bagian A) telah diunggah pada docs/ atau README.md.
-- Draft laporan (Sampul, 1.1, 1.2 awal, rencana 3.2) tersimpan di docs/ pada branch main.
+MH. Galang Satrio Nagoro-263140707111020 @galanggstr24
+Setup Repo, Struktur Data Barang, Menu Utama, Fitur Create, Validasi Input & Laporan Bab I, II, dan III
+<https://github.com/.../pull/1>
+
+Wina Listiani-263140707111035	@winalistianii19	
+Fitur Read, Fitur Update, Hitung Total, Diskon & Laporan Bab III	
+<https://github.com/.../pull/2>
+
+Suci Nurul Fatimah-263140707111038 @sucynf	
+Fitur Delete, Fitur Search, Pembayaran, Update Stok, Struk & Laporan Bab II dan III	<https://github.com/.../pull/3>
